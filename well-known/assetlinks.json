@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mashtal_namaa_4",
+    "sha256_cert_fingerprints": ["9A:FB:E9:52:97:F0:69:8A:C0:C6:FB:FD:C3:6D:EA:C1:9C:4A:F7:9B:C7:74:B1:DF:38:21:63:4B:B5:69:9D:C1"]
+  }
+}]
